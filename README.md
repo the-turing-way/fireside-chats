@@ -8,6 +8,10 @@ The Turing Way Fireside Chat series aims to foster discussions on topics of broa
 
 | Name | Date | Notes link | Youtube link |
 | ----- | ---- |----------- | --------------- |
+| Governance models to share power | 2025-08-28 | [Etherpad](https://annuel2.framapad.org/p/ttw-fireside-chat-august2025) / [Github](/notes/20250828-fireside-chat.md) | [Youtube](https://www.youtube.com/watch?v=iPR2P2Jyj1U&list=PLBxcQEfGu3Dl521skBqViIQVsSUZ-VYi2) |
+| Examples of governance| 2025-07-31 | [Etherpad](https://annuel2.framapad.org/p/ttw-fireside-chat-july2025) / [Github](/notes/20250731-fireside-chat.md) | [Youtube](https://www.youtube.com/watch?v=9H5XcSzvmyc&list=PLBxcQEfGu3Dl521skBqViIQVsSUZ-VYi2) |
+| Why does governance matter? | 2025-06-30 | [Etherpad](https://annuel2.framapad.org/p/ttw-fireside-chat-june2025) / [Github](/notes/20250630-fireside-chat.md) | [Youtube](https://www.youtube.com/watch?v=T5bNZ4nUa8A&list=PLBxcQEfGu3Dl521skBqViIQVsSUZ-VYi2) |
+| Governance in The Turing Way | 2025-06-19 |  | [Youtube](https://www.youtube.com/watch?v=HdpWr3Y0kac&list=PLBxcQEfGu3Dl521skBqViIQVsSUZ-VYi2) |
 | Nuturing Open Science in Challenging Economic and Political times | 2025-03-06 | [Etherpad](https://annuel2.framapad.org/p/ttw-fireside-chat-mar2025) / [Github](/notes/20250306-fireside-chat.md) | [Youtube](https://www.youtube.com/watch?v=p2Odyp9VIPA&list=PLBxcQEfGu3Dl521skBqViIQVsSUZ-VYi2) |
 
 ## 2024
